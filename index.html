@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mohamed Sayed Abdelkader - Computer Science Student and Backend .NET Developer portfolio.">
+  <title>Mohamed Sayed Abdelkader | Backend .NET Developer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="loader" aria-label="Loading portfolio">
+    <div class="loader-core">
+      <span></span>
+      <p>Initializing Portfolio</p>
+    </div>
+  </div>
+
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+  <canvas id="particle-canvas" aria-hidden="true"></canvas>
+
+  <header class="site-header" id="site-header">
+    <nav class="navbar" aria-label="Primary navigation">
+      <a class="brand" href="#hero" aria-label="Mohamed Sayed Abdelkader home">
+        <span class="brand-mark">MS</span>
+        <span class="brand-text">Mohamed.dev</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="hero">
+      <div class="scanline"></div>
+      <div class="hero-orbit hero-orbit-one"></div>
+      <div class="hero-orbit hero-orbit-two"></div>
+      <div class="hero-grid"></div>
+      <div class="hero-content reveal">
+        <div class="eyebrow">
+          <span class="pulse"></span>
+          Available for backend opportunities
+        </div>
+        <h1>Mohamed Sayed Abdelkader</h1>
+        <p class="hero-title">Computer Science Student & Backend .NET Developer</p>
+        <div class="typing-panel" aria-live="polite">
+          <span class="terminal-prefix">&gt;</span>
+          <span id="typing-text"></span>
+          <span class="caret"></span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary magnetic" href="#projects">View Projects</a>
+          <a class="btn btn-ghost magnetic" href="Mohamed_Sayed_BackendDotnet.pdf" download>Download CV</a>
+          <a class="btn btn-soft magnetic" href="#contact">Contact Me</a>
+        </div>
+      </div>
+      <aside class="hero-console reveal" aria-label="Developer profile status">
+        <div class="console-top">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <div class="console-body">
+          <p><span>runtime</span> ASP.NET Core</p>
+          <p><span>database</span> SQL Server + EF Core</p>
+          <p><span>architecture</span> SOLID + Clean</p>
+          <p><span>security</span> JWT Authentication</p>
+        </div>
+      </aside>
+      <a class="scroll-cue" href="#about" aria-label="Scroll to about">
+        <span></span>
+      </a>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="section-heading reveal">
+        <span>Profile</span>
+        <h2>Backend systems with precision, scale, and security.</h2>
+      </div>
+      <div class="about-layout">
+        <article class="glass-card about-card reveal">
+          <h3>Professional Summary</h3>
+          <p>
+            Passionate Backend .NET Developer focused on scalable backend systems,
+            REST APIs, Clean Architecture, and secure authentication systems.
+          </p>
+          <div class="about-chips">
+            <span>API Design</span>
+            <span>Authentication</span>
+            <span>Database Modeling</span>
+            <span>Production Mindset</span>
+          </div>
+        </article>
+        <div class="stats-grid">
+          <div class="stat-card reveal">
+            <strong data-count="6">0</strong>
+            <span>Projects</span>
+          </div>
+          <div class="stat-card reveal">
+            <strong data-count="34">0</strong>
+            <span>API Endpoints</span>
+          </div>
+          <div class="stat-card reveal">
+            <strong>ASP.NET Core</strong>
+            <span>Developer</span>
+          </div>
+          <div class="stat-card reveal">
+            <strong>SQL Server</strong>
+            <span>& EF Core</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills" id="skills">
+      <div class="section-heading reveal">
+        <span>Skill Matrix</span>
+        <h2>Modern backend stack, mapped like a command center.</h2>
+      </div>
+      <div class="skills-grid" id="skills-grid"></div>
+    </section>
+
+    <section class="section projects" id="projects">
+      <div class="section-heading reveal">
+        <span>Build Log</span>
+        <h2>Premium backend projects with practical engineering depth.</h2>
+      </div>
+      <div class="projects-grid">
+        <article class="project-card featured-project reveal">
+          <div class="project-aura" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <div class="project-signal" aria-hidden="true">
+            <span>Live Architecture Preview</span>
+          </div>
+          <div class="project-index">01</div>
+          <div class="project-badge">Graduation Project for Course</div>
+          <h3>Domestic Services Booking Platform</h3>
+          <p>
+            A production-minded service marketplace backend for booking home services,
+            managing providers, customer requests, secure authentication, and complete
+            business workflows with scalable API design.
+          </p>
+          <div class="tech-stack">
+            <span>ASP.NET Core</span>
+            <span>Web API</span>
+            <span>EF Core</span>
+            <span>JWT</span>
+            <span>SQL Server</span>
+          </div>
+          <ul>
+            <li>Course graduation project with real-world production scope</li>
+            <li>Role-based authentication and protected service workflows</li>
+            <li>Booking, provider, customer, and request management</li>
+            <li>Structured backend logic ready for future production expansion</li>
+          </ul>
+          <div class="readiness-meter" aria-label="Production readiness highlight">
+            <div>
+              <span>Production Readiness</span>
+              <strong>92%</strong>
+            </div>
+            <i></i>
+          </div>
+          <a class="project-link magnetic" href="https://github.com/Ahmedweb22/Servers-Booking-Platform" target="_blank" rel="noreferrer">GitHub</a>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-index">02</div>
+          <h3>E-Commerce Web API</h3>
+          <p>A scalable REST API for products, carts, orders, payment workflows, and authenticated customer operations.</p>
+          <div class="tech-stack">
+            <span>SOLID Architecture</span>
+            <span>Scalar</span>
+            <span>SignalR</span>
+            <span>Stripe</span>
+          </div>
+          <ul>
+            <li>Modular API endpoints</li>
+            <li>Payment integration</li>
+            <li>Structured business layers</li>
+          </ul>
+          <a class="project-link magnetic" href="https://github.com/MoSayed335/Ecommerce-API" target="_blank" rel="noreferrer">GitHub</a>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-index">03</div>
+          <h3>E-Commerce MVC</h3>
+          <p>A full MVC shopping experience with catalog management, cart workflows, and clean database-backed features.</p>
+          <div class="tech-stack">
+            <span>ASP.NET MVC</span>
+            <span>SQL Server</span>
+            <span>LINQ</span>
+            <span>EF Core</span>
+          </div>
+          <ul>
+            <li>Admin product operations</li>
+            <li>Cart and checkout flow</li>
+            <li>Responsive MVC views</li>
+          </ul>
+          <a class="project-link magnetic" href="https://github.com/MoSayed335/Ecommerce" target="_blank" rel="noreferrer">GitHub</a>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-index">04</div>
+          <h3>Cinema Management System</h3>
+          <p>A management system for movies, halls, showtimes, booking logic, and organized administrative operations.</p>
+          <div class="tech-stack">
+            <span>C#</span>
+            <span>ASP.NET Core</span>
+            <span>SQL Server</span>
+            <span>Web API</span>
+          </div>
+          <ul>
+            <li>Showtime scheduling</li>
+            <li>Reservation workflows</li>
+            <li>Management dashboards</li>
+          </ul>
+          <a class="project-link magnetic" href="https://github.com/MoSayed335/Cinema" target="_blank" rel="noreferrer">GitHub</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section experience" id="experience">
+      <div class="section-heading reveal">
+        <span>Timeline</span>
+        <h2>Focused growth through training and independent development.</h2>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass-card">
+            <span>Training</span>
+            <h3>Eraa Soft Backend .NET Trainee</h3>
+            <p>Strengthened backend fundamentals, ASP.NET Core patterns, database work, and production-oriented API practices.</p>
+          </div>
+        </article>
+        <article class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass-card">
+            <span>Independent Work</span>
+            <h3>Independent Backend Developer</h3>
+            <p>Built portfolio-grade .NET projects with secure authentication, clean architecture, EF Core, and REST API design.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section education" id="education">
+      <div class="education-card glass-card reveal">
+        <span class="section-kicker">Education</span>
+        <h2>Bachelor of Computer Science</h2>
+        <p>Expected Graduation: 2027</p>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="section-heading reveal">
+        <span>Contact</span>
+        <h2>Ready to connect, collaborate, and build serious backend systems.</h2>
+      </div>
+      <div class="contact-grid">
+        <a class="contact-card reveal magnetic" href="mailto:mo.sayed2037@gmail.com">
+          <span>Email</span>
+          <strong>mo.sayed2037@gmail.com</strong>
+        </a>
+        <a class="contact-card reveal magnetic" href="https://github.com/MoSayed335" target="_blank" rel="noreferrer">
+          <span>GitHub</span>
+          <strong>github.com/MoSayed335</strong>
+        </a>
+        <a class="contact-card reveal magnetic" href="https://linkedin.com/in/mo7amed-abdelkader" target="_blank" rel="noreferrer">
+          <span>LinkedIn</span>
+          <strong>linkedin.com/in/mo7amed-abdelkader</strong>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <button class="back-to-top" type="button" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
